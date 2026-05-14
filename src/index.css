@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --animate-soft-pop: soft-pop 0.7s ease;
+
+  @keyframes soft-pop {
+    0% {
+      transform: scale(0.98);
+      opacity: 0.78;
+    }
+    45% {
+      transform: scale(1.04);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #020617;
+}
+
+button {
+  font: inherit;
+}
