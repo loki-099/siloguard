@@ -31,18 +31,18 @@ int previousGasValue = 0;
    WIFI CREDENTIALS
 ========================= */
 
-const char* ssid = "REGISTRATION WIFI";
-const char* password = "12345678";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 /* =========================
    SUPABASE CONFIG
 ========================= */
 
 String SUPABASE_URL =
-  "https://ppdbyklvrmmerxgtqwlm.supabase.co";
+  "https://your-project-ref.supabase.co";
 
 String SUPABASE_KEY =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBwZGJ5a2x2cm1tZXJ4Z3Rxd2xtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg3NTYyNTcsImV4cCI6MjA5NDMzMjI1N30.rw1d_7EZDutvts-ucF7q9IKNwoAe-W_aDCRjDuMi4-g";
+  "YOUR_SUPABASE_ANON_KEY";
 
 /* =========================
    API ENDPOINTS
